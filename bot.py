@@ -1,12 +1,12 @@
 import re
+import os
 from aiogram import Bot, Dispatcher, types
 from aiogram.utils import executor
 
-TOKEN = "8770903275:AAFAI_BvWkvdvlZTdod8vsv6UQzfXoksG8k"
+TOKEN = os.getenv("8770903275:AAFAI_BvWkvdvlZTdod8vsv6UQzfXoksG8k")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher(bot)
-
 warnings = {}
 
 # 🤬 katta so‘kinish listi (namuna)
